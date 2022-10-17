@@ -1,9 +1,12 @@
 ## Product Backlog
 
-| Identificador  | Épica | Nombre               | Descripción     | Responsables      | 
-|----------------|----------------------|-----------------|------------------|---|
-| [HU01](HU01) | Gestión de álbumes | Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | GR - HI |
-| [HU02](HU02) | Gestión de álbumes | Consultar la información detallada de un álbum | Como usuario visitante quiero ver el detalle de un álbum para ampliar la información sobre él | EM - LC |
+- [x] Se definió el [Backlog](Product-backlog) del producto, tanto en la wiki como en el [kanban](https://github.com/users/gromeron/projects/5) del proyecto
+- [x] Se realizó detalle de las HU ([wiki](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/wiki/Product-backlog) y [kanban](https://github.com/users/gromeron/projects/5)) 
+- [ ] Estimación de los PHU mediante *Planning Poker* (Reunión 18OCT22)
+
+## Diseño UX / UI
+- [ ] Se da inicio a la versión inicial de [diseño UX/UI](UX-UI-design) de la app
+- [ ] Creación de prototipo digital de media fidelidad (wireframe navegable) con la UI de las 8 HU seleccionadas
 
 
 ## Reuniones
