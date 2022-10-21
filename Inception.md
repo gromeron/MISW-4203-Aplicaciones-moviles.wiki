@@ -6,7 +6,7 @@
 
 ## Diseño UX / UI
 - [x] Se da inicio a la versión inicial de [diseño UX/UI](UX-UI-design) de la app
-- [ ] Creación de prototipo digital de media fidelidad (wireframe navegable) con la UI de las 8 HU seleccionadas
+- [x] Creación de prototipo digital de media fidelidad ([wireframe navegable](https://www.figma.com/proto/7UZ7xFo6fLzEa8amBIrqfj/App_Vinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2) ) con la UI de las 8 HU seleccionadas
 
 
 ## Reuniones
