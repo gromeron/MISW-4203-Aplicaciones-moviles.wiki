@@ -7,8 +7,8 @@
 ## Diseño UX / UI
 - [x] Se da inicio a la versión inicial de [diseño UX/UI](UX-UI-design) de la app
 - [x] Creación de prototipo digital de media fidelidad (wireframe navegable) con la UI de las 8 HU seleccionadas
-https://www.figma.com/proto/7UZ7xFo6fLzEa8amBIrqfj/App_Vinilos?node-id=1%3A43&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2 
 
+https://www.figma.com/proto/7UZ7xFo6fLzEa8amBIrqfj/App_Vinilos?node-id=1%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A2
 
 ## Reuniones
 - [Jueves 13OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ETkhTcE8csdHjI8kl1b7LR0Bijjimw6rebfeF3uic2-puw?e=q2rFbE)
