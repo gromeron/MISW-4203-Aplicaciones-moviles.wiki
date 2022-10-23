@@ -2,7 +2,7 @@
 
 - [x] Se definió el [Backlog](Product-backlog) del producto, tanto en la wiki como en el [kanban](https://github.com/users/gromeron/projects/5) del proyecto
 - [x] Se realizó detalle de las HU ([wiki](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/wiki/Product-backlog) y [kanban](https://github.com/users/gromeron/projects/5)) 
-- [x] Estimación de los PHU mediante *Planning Poker* (Reunión 18OCT22)
+- [x] Estimación de los PHU mediante *Planning Poker* [Reunión 18OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EdKeGEW6wCVHvtmmqNKjxOUBTvHKpa2CdJHyP0C-u8yVgQ?e=JYahKS)
 
 ## Diseño UX / UI
 - [x] Se da inicio a la versión inicial de [diseño UX/UI](UX-UI-design) de la app
