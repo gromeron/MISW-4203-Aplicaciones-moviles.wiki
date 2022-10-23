@@ -13,3 +13,7 @@
 - [Jueves 13OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ETkhTcE8csdHjI8kl1b7LR0Bijjimw6rebfeF3uic2-puw?e=q2rFbE)
 - [Sabado 15OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EaDqbZZ174RJooYwa-iIR-0BYkzsIPihmorc8eX3co6kTQ?e=FG17iF)
 - [Martes 18OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EdKeGEW6wCVHvtmmqNKjxOUBTvHKpa2CdJHyP0C-u8yVgQ?e=JYahKS)
+
+- [Jueves 20OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EdKeGEW6wCVHvtmmqNKjxOUB58MM1g4bIGIYslk3_-cTrg?e=ygyU0U)
+
+- [Sabado 22OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/Ec7apnSlQoxFjDF7FD43vOUBrUcgVQ0vqngDeQOkXYi9UA?e=aP9hNR)
