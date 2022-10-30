@@ -7,8 +7,10 @@
 
 ## Diseño Arquitectónico
 ### Diagrama de clases
+![image](https://user-images.githubusercontent.com/98790008/198898542-cd37e8ba-247b-486a-8825-db0adcb006c1.png)
 
 ### Diagrama de componentes
+![image](https://user-images.githubusercontent.com/98790008/198898481-a8a45060-2639-46e5-8a11-5057d1312f25.png)
 
 ### Diagrama de paquetes
 
