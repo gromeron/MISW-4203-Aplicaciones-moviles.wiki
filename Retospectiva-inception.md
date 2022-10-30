@@ -1,0 +1,1 @@
+A continuación la retrospectiva del Inception llevada a cabo durante la primera parte del sprint 1
