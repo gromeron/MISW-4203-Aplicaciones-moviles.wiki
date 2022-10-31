@@ -13,9 +13,9 @@
 ![image](https://user-images.githubusercontent.com/99194608/198924996-770f10b7-2040-4f40-a80d-db519399a8cf.png)
 
 ### Diagrama de paquetes
+![image](https://user-images.githubusercontent.com/98790008/198926520-1b3d26c6-cda3-4521-9f30-a1b66b89e495.png)
 
 ## Estrategia de pruebas
-
 * [Estrategia de pruebas Sprint 1](Estrategia-de-pruebas)
 
 
