@@ -18,6 +18,9 @@
 ## Estrategia de pruebas
 * [Estrategia de pruebas Sprint 1](Estrategia-de-pruebas)
 
+## APK del proyecto
+- [APK](https://uniandes.sharepoint.com/:u:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EbEtj-VYjz5GvwadF2-d-LwB7pQpjaaG3927iraTAmoVWw?e=hM4mAJ)
+
 
 ## Reuniones
 - [Sabado 29OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ETObZnUVtkhMoZX5OK7tuH4BCbHqiQLAbNe1OgYU7y3zFA?e=n2bw0S)
