@@ -6,12 +6,12 @@ The sofware design company (TSDC) solicita la creación de la versión para disp
 Funcionalidades bajo prueba 
 1. Consultar catálogo de álbumes
 2. Consultar la información detallada de un álbum
-3. Consultar el listado de artistas
-4. Consultar la información detallada de un artista
-5. Consultar listado de coleccionistas
-6. Consultar la información detallada de coleccionista
-7. Crear un álbum
-8. Asociar tracks con un álbum
+#3. Consultar el listado de artistas
+#4. Consultar la información detallada de un artista
+#5. Consultar listado de coleccionistas
+#6. Consultar la información detallada de coleccionista
+#7. Crear un álbum
+#8. Asociar tracks con un álbum
 
 --- 
 ### Objetivos
