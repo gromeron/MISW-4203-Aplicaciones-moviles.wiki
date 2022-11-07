@@ -19,7 +19,7 @@
 * [Estrategia de pruebas Sprint 1](Estrategia-de-pruebas)
 
 ## APK del proyecto
-- [APK](https://uniandes.sharepoint.com/:u:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EbEtj-VYjz5GvwadF2-d-LwB7pQpjaaG3927iraTAmoVWw?e=hM4mAJ)
+- [Vynils-APK](https://uniandes.sharepoint.com/:u:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EUfq3wJiGm1GkTBilGUZ-9oBp-GeCvb0RtISNmAWNdjLDQ?e=mmIKeD)
 
 
 ## Reuniones
