@@ -48,3 +48,7 @@ Relacionado a la infraestructura necesaria para ejecutar las pruebas, para ahorr
 ### Distribucion de esfuerzos
 --- 
 Se hará uso de la distribución de esfuerzos tipo Pirámide de Alister Scott, sin embargo, por el tiempo necesario para poder cumplir a cabalidad con dicha distribución se acota esta, enfocándonos en las pruebas automatizadas de API y las pruebas de componentes para poder validar que las funcionalidades cumplen con lo requerido, así como identificar posibles fallos evaluando escenarios negativos y poco comunes donde dicha funcionalidad puede verse afectada.
+
+### Resultados de la estrategia de pruebas
+--- 
+[en este link podras acceder al set de pruebas realizadas desglozadas 1 por 1 ](https://uniandes.sharepoint.com/:x:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EbWdM2iwkRpEnRTbPRgtVVQBsLSgUUpjbbdTPwcoZLhEyA?e=CnxeA2)
