@@ -23,5 +23,5 @@
 
 
 ## Reuniones
-- [Sabado 29OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ETObZnUVtkhMoZX5OK7tuH4BCbHqiQLAbNe1OgYU7y3zFA?e=n2bw0S)
-- [Domingo 30OCT22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/Ea5vAXKy8JdJpqz22QeuAnwBGDwpAbPmaCOskAqrY-5AEA?e=sENMtR)
+- [Jueves 03NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EXkgxaPL6ANGsZobSBwCLP8B22ucDOFJ5ZGq7KNSJ_orjA?e=t4OH7s)
+- [Sabado 05NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EdvID7X9DuJNo82wrvrjiggBtDLOynbGmPxPCxHRl1Huqg?e=JgedhX)
