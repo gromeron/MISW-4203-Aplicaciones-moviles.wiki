@@ -15,6 +15,46 @@
 
 ### Diagrama de paquetes
 ![image](https://user-images.githubusercontent.com/98790008/198926520-1b3d26c6-cda3-4521-9f30-a1b66b89e495.png)
+```
+.
+├── AndroidManifest.xml
+├── java
+│   └── com
+│       └── uniandes
+│           └── vynilsapp
+│               ├── data
+│               │   ├── db
+│               │   │   ├── AlbumMock.kt
+│               │   │   └── ArtistMock.kt
+│               │   ├── model
+│               │   │   ├── Album.kt
+│               │   │   ├── Comment.kt
+│               │   │   ├── Performer.kt
+│               │   │   ├── PerformerPrize.kt
+│               │   │   └── Track.kt
+│               │   ├── repository
+│               │   │   ├── AlbumRepository.kt
+│               │   │   └── ArtistRepository.kt
+│               │   └── service
+│               │       ├── AlbumApi.kt
+│               │       ├── ApiClient.kt
+│               │       ├── ArtistApi.kt
+│               │       ├── RetrofitBroker.kt
+│               │       └── VolleyBroker.kt
+│               ├── view
+│               │   ├── album
+│               │   │   ├── AlbumAdapter.kt
+│               │   │   ├── AlbumDetailActivity.kt
+│               │   │   ├── AlbumListActivity.kt
+│               │   │   └── AlbumViewHolder.kt
+│               │   └── artist
+│               │       ├── ArtistAdapter.kt
+│               │       ├── ArtistListActivity.kt
+│               │       └── ArtistViewHolder.kt
+│               └── viewmodel
+│                   ├── AlbumViewModel.kt
+│                   └── ArtistViewModel.kt
+```
 
 ## Estrategia de pruebas
 * [Estrategia de pruebas Sprint 2](Estrategia-de-pruebas)
