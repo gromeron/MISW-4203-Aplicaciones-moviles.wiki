@@ -21,6 +21,8 @@
 ## APK del proyecto
 - [Vynils-APK](https://uniandes.sharepoint.com/:u:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EUfq3wJiGm1GkTBilGUZ-9oBp-GeCvb0RtISNmAWNdjLDQ?e=mmIKeD)
 
+## Grafica de velocidad del sprint
+
 
 ## Reuniones
 - [Jueves 03NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EXkgxaPL6ANGsZobSBwCLP8B22ucDOFJ5ZGq7KNSJ_orjA?e=t4OH7s)
