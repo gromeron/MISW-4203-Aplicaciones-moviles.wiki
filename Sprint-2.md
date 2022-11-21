@@ -71,6 +71,8 @@
 
 ## Grafica de velocidad del sprint
 
+![Burn-down-chart](https://user-images.githubusercontent.com/98790008/202938119-253313d7-e0c3-405e-97be-9a806a9d4d14.png)
+
 ## Reflexión de la estimación del sprint 1
 Después de analizar los avances del sprint 1 llegamos la conclusión que lo estimado estuvo cercano a lo estimado, aunque en el sprint 2 hubo necesidad de mejorar la arquitectura de la aplicación ya que al comienzo no se tenia muy clara la distribución de los paquetes ni la aplicación del patrón seleccionado.
 
