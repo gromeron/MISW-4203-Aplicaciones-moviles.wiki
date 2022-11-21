@@ -17,43 +17,50 @@
 ![image](https://user-images.githubusercontent.com/98790008/198926520-1b3d26c6-cda3-4521-9f30-a1b66b89e495.png)
 ```
 .
-├── AndroidManifest.xml
-├── java
-│   └── com
-│       └── uniandes
-│           └── vynilsapp
-│               ├── data
-│               │   ├── db
-│               │   │   ├── AlbumMock.kt
-│               │   │   └── ArtistMock.kt
-│               │   ├── model
-│               │   │   ├── Album.kt
-│               │   │   ├── Comment.kt
-│               │   │   ├── Performer.kt
-│               │   │   ├── PerformerPrize.kt
-│               │   │   └── Track.kt
-│               │   ├── repository
-│               │   │   ├── AlbumRepository.kt
-│               │   │   └── ArtistRepository.kt
-│               │   └── service
-│               │       ├── AlbumApi.kt
-│               │       ├── ApiClient.kt
-│               │       ├── ArtistApi.kt
-│               │       ├── RetrofitBroker.kt
-│               │       └── VolleyBroker.kt
-│               ├── view
-│               │   ├── album
-│               │   │   ├── AlbumAdapter.kt
-│               │   │   ├── AlbumDetailActivity.kt
-│               │   │   ├── AlbumListActivity.kt
-│               │   │   └── AlbumViewHolder.kt
-│               │   └── artist
-│               │       ├── ArtistAdapter.kt
-│               │       ├── ArtistListActivity.kt
-│               │       └── ArtistViewHolder.kt
-│               └── viewmodel
-│                   ├── AlbumViewModel.kt
-│                   └── ArtistViewModel.kt
+├── data
+│   ├── db
+│   │   ├── AlbumMock.kt
+│   │   ├── ArtistMock.kt
+│   │   └── CollectorMock.kt
+│   ├── model
+│   │   ├── Album.kt
+│   │   ├── CollectorAlbum.kt
+│   │   ├── Collector.kt
+│   │   ├── Comment.kt
+│   │   ├── FavoritePerformer.kt
+│   │   ├── Performer.kt
+│   │   ├── PerformerPrize.kt
+│   │   └── Track.kt
+│   ├── repository
+│   │   ├── AlbumRepository.kt
+│   │   ├── ArtistRepository.kt
+│   │   └── CollectorRepository.kt
+│   └── service
+│       ├── AlbumApi.kt
+│       ├── ApiClient.kt
+│       ├── ArtistApi.kt
+│       ├── CollectorApi.kt
+│       ├── RetrofitBroker.kt
+│       └── VolleyBroker.kt
+├── view
+│   ├── album
+│   │   ├── AlbumAdapter.kt
+│   │   ├── AlbumDetailActivity.kt
+│   │   ├── AlbumListActivity.kt
+│   │   └── AlbumViewHolder.kt
+│   ├── artist
+│   │   ├── ArtistAdapter.kt
+│   │   ├── ArtistDetailActivity.kt
+│   │   ├── ArtistListActivity.kt
+│   │   └── ArtistViewHolder.kt
+│   └── collector
+│       ├── CollectorAdapter.kt
+│       ├── CollectorListActivity.kt
+│       └── CollectorViewHolder.kt
+└── viewmodel
+    ├── AlbumViewModel.kt
+    ├── ArtistViewModel.kt
+    └── CollectorViewModel.kt
 ```
 
 ## Estrategia de pruebas
@@ -77,6 +84,12 @@ Se espera que en esta nueva iteración tengamos un avance en lo que respecta a l
 - Inicio del uso de corutinas para mejoramiento en el performance de la aplicación
 - Inclusión de observables en el ViewModel para mejorar el comportamiento de la vista ante cambios que vienen de la API
 
+## Reporte de perfilamiento de la App
+
+1. La aplicación cumple con el concepto de vistas recicladas, ya que hace uso del módulo `RecyclerView` el cual permite reciclar las vistas en los componentes de listar elementos, y los consume nuevamente.
+2. Se hizo la implementación del concepto de Data Binding, el cual permite optimizar memoria en la aplicación ya que los llamados a las variables no se hacen de manera repetitiva y solamente se renuevan las peticiones de los datos que hayan cambiado.
+
+
 ## Reuniones
-- [Viernes 11NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ERmIjZ64dOlBv_AAVFQ1FJQBsCF6L-0iUmHzUn2xGsr70w?e=UG1dNr)
-- [Sabado 12NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EVgqcvQ0PFtJvDDPssQZBkIBwveADChO_jjJp8DmzqA2pw?e=JCgISE)
+- [Miercoles 16NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EaOb8Csmsr5EtFugJ1O1XFgBkMkK9VYcnGH0GzQtZ26baQ?e=4aKDnV)
+- [Sabado 19NOV22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/ET66o7AZD11Itd9jVIiHUTYBDR3gytu0egN42EITzzdmKA?e=DV5qA8)

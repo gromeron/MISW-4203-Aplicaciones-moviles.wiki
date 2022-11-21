@@ -11,7 +11,9 @@
   * [Sprint 3](Sprint-3)
 
 ## Pruebas
-  * [Estrategia de pruebas](Estrategia-de-pruebas)
+  * [Estrategia de pruebas Sprint 1](Estrategia-de-pruebas-sprint-1)
+  * [Estrategia de pruebas Sprint 2](Estrategia-de-pruebas-sprint-2)
 
 ## Retrospectivas
   * [Inception](Retospectiva-inception)
+  * [Sprint 1](Retospectiva-sprint-1)
