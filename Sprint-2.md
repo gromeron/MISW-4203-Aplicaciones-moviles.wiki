@@ -64,10 +64,10 @@
 ```
 
 ## Estrategia de pruebas
-* [Estrategia de pruebas Sprint 2](Estrategia-de-pruebas)
+* [Estrategia de pruebas Sprint 2](Estrategia-de-pruebas-sprint-2)
 
 ## APK del proyecto
-- [Vynils-APK](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/releases/download/v1.2/app-vynils.apk)
+- [Vynils-APK](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/releases/download/v2.0/app-vynils-v2.0.apk)
 
 ## Grafica de velocidad del sprint
 
