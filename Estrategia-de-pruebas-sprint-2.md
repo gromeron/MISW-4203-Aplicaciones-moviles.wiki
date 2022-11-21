@@ -6,12 +6,9 @@ The sofware design company (TSDC) solicita la creación de la versión para disp
 Funcionalidades bajo prueba 
 1. Consultar catálogo de álbumes
 2. Consultar la información detallada de un álbum
-#3. Consultar el listado de artistas
-#4. Consultar la información detallada de un artista
-#5. Consultar listado de coleccionistas
-#6. Consultar la información detallada de coleccionista
-#7. Crear un álbum
-#8. Asociar tracks con un álbum
+3. Consultar el listado de artistas
+4. Consultar la información detallada de un artista
+5. Consultar listado de coleccionistas
 
 --- 
 ### Objetivos
@@ -19,7 +16,7 @@ Funcionalidades bajo prueba
 1. Realizar un set de pruebas automatizadas E2E (end two end) con [Spreso](https://developer.android.com/training/testing/espresso). 
 2. Realizar de forma iterativa al finalizar las implementaciones de las historias de usuario antes de terminar el spring, las pruebas automatizadas.  
 3. Mantener una cobertura de pruebas automatizadas por historia de usuario mayor al 80%
-4. Crear un set de pruebas automatizadas que pueda ser ejecutado para diferentes versiones de Android que sean L o superiores.
+4. Crear un set de pruebas automatizadas que pueda ser ejecutado para diferentes versiones de Android que sean L o superiores, asi como diferentes equipos que presenten tamaños de pantalla variados.
 5. Verificación funcional 
 6. Validación funcional 
 7. Enfocarnos en pruebas automatizadas
@@ -42,13 +39,12 @@ Relacionado a la infraestructura necesaria para ejecutar las pruebas, para ahorr
 | Nivel       | Tipo        | Tecnica                      | Objetivo      |
 |---------    |---------    |---------------------------   |---------      |
 | Integracion | Funcionales | Pruebas automatizadas de API | 1,2,3,4,5,6,7 |
-| Integracion | Negativas   | Pruebas automatizadas de API | 1,2,3,4,5,6,7 |
 | Integracion | Positivas   | Pruebas automatizadas de API | 1,2,3,4,5,6,7 |
 
 ### Distribucion de esfuerzos
 --- 
-Se hará uso de la distribución de esfuerzos tipo Pirámide de Alister Scott, sin embargo, por el tiempo necesario para poder cumplir a cabalidad con dicha distribución se acota esta, enfocándonos en las pruebas automatizadas de API y las pruebas de componentes para poder validar que las funcionalidades cumplen con lo requerido, así como identificar posibles fallos evaluando escenarios negativos y poco comunes donde dicha funcionalidad puede verse afectada.
+Se hará uso de la distribución de esfuerzos tipo cono de helado enfocándonos en las pruebas automatizadas de API y las pruebas de componentes para poder validar que las funcionalidades cumplen con lo requerido.
 
 ### Resultados de la estrategia de pruebas
 --- 
-[en este link podras acceder al set de pruebas realizadas desglozadas 1 por 1 ](https://uniandes.sharepoint.com/:x:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EbWdM2iwkRpEnRTbPRgtVVQBsLSgUUpjbbdTPwcoZLhEyA?e=CnxeA2)
+[en este link](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/blob/master/TestResults.html) podras acceder al set de pruebas realizadas desglozadas 1 por 1 en formato de html, en este caso es necesario descargalor y abrirlo en un navegador para poder revisar con detalle cada prueba de las 80 pruebas realizadas
