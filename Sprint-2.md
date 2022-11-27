@@ -69,7 +69,7 @@
 ## APK del proyecto
 - [Vynils-APK](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/releases/download/v2.0/app-vynils-v2.0.apk)
 
-## Grafica de velocidad del sprint
+## Grafica de velocidad del sprint 1
 
 ![Burn-down-chart](https://user-images.githubusercontent.com/98790008/202938119-253313d7-e0c3-405e-97be-9a806a9d4d14.png)
 
