@@ -93,5 +93,5 @@ Se espera que en esta nueva iteración tengamos un avance en lo que respecta a l
 
 
 ## Reuniones
-- [Domingo 27NOV22]()
+- [Domingo 27NOV22](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EQV4hcBT0ydGoXVzBGbKUUkBC8KuyBPwb8uDdfjSGsw1Pw?e=FHZkoX)
 
