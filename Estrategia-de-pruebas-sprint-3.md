@@ -9,6 +9,8 @@ Funcionalidades bajo prueba
 3. Consultar el listado de artistas
 4. Consultar la información detallada de un artista
 5. Consultar listado de coleccionistas
+6. Consultar informacion detallada de coleccionista
+7. Crear nuevo registro de album
 
 --- 
 ### Objetivos
@@ -47,4 +49,4 @@ Se hará uso de la distribución de esfuerzos tipo cono de helado enfocándonos 
 
 ### Resultados de la estrategia de pruebas
 --- 
-[en este link](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/blob/master/TestResults.html) podras acceder al set de pruebas realizadas desglozadas 1 por 1 en formato de html, en este caso es necesario descargalor y abrirlo en un navegador para poder revisar con detalle cada prueba de las 80 pruebas realizadas
+[en este link](https://uniandes.sharepoint.com/:u:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EWr_UHGe8BhGiwTqPmBXb50BdT8zZcpUXvyug8aX4sQc_w?e=GXjpjU) podras acceder al set de pruebas realizadas desglozadas 1 por 1 en formato de html con detalle cada prueba de las 118 pruebas realizadas

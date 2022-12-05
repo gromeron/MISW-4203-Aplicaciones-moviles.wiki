@@ -25,3 +25,4 @@ Bienvenidos a la Wiki del repostirorio **MISW-4203-Aplicaciones-moviles** del cu
 4. [Kanban en Github](https://github.com/users/gromeron/projects/5)
 5. Gestión centralizada de la información - [MIRO](https://miro.com/app/board/uXjVPOBaGyM=/)
 6. [Wiki en github](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/wiki)
+7. Estrategia de pruebas [Estrategia de pruebas Sprint 3](Estrategia-de-pruebas-sprint-3)
