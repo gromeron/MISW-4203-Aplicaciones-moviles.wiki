@@ -85,13 +85,19 @@ Se espera que en esta nueva iteración tengamos un avance en lo que respecta a l
 - Avance con las primeras historias de usuario del segundo sprint
 - Inicio del uso de corutinas para mejoramiento en el performance de la aplicación
 - Inclusión de observables en el ViewModel para mejorar el comportamiento de la vista ante cambios que vienen de la API
+- La aplicación cumple con el concepto de vistas recicladas, ya que hace uso del módulo `RecyclerView` el cual permite reciclar las vistas en los componentes de listar elementos, y los consume nuevamente.
+- Se hizo la implementación del concepto de Data Binding, el cual permite optimizar memoria en la aplicación ya que los llamados a las variables no se hacen de manera repetitiva y solamente se renuevan las peticiones de los datos que hayan cambiado.
 
 ## Reporte de perfilamiento de la App
 
-1. La aplicación cumple con el concepto de vistas recicladas, ya que hace uso del módulo `RecyclerView` el cual permite reciclar las vistas en los componentes de listar elementos, y los consume nuevamente.
-2. Se hizo la implementación del concepto de Data Binding, el cual permite optimizar memoria en la aplicación ya que los llamados a las variables no se hacen de manera repetitiva y solamente se renuevan las peticiones de los datos que hayan cambiado.
+1. Se hizo el perfilamiento de la aplicación y se pudo probar el funcionamiento de la misma asi como el uso de recursos que presenta, tal y como se puede observar en el [reporte de perfilamiento](Reporte-de-perfilamiento).
+
+## Buenas prácticas en accesibilidad
+
+1. Se hizo uso del `code inspecor` para inspeccionar la aplicación y se pudo observar que hacian falta las mejoras referentes a los tags de las imágenes los cuales son atributos `contentDescrption`.
 
 
 ## Reuniones
 - [Domingo 27NOV22](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EQV4hcBT0ydGoXVzBGbKUUkBC8KuyBPwb8uDdfjSGsw1Pw?e=FHZkoX)
+- [Domingo 04DIC22](https://uniandes.sharepoint.com/:v:/s/Ingenieria_de_Software_para_aplicaciones_moviles/EUEOgGlW_cpDvaoxCr7Y47IBbaRbSeP9nYQPedUflpZ4Bw?e=BvzieO)
 
