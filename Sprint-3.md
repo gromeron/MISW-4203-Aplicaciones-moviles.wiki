@@ -96,6 +96,12 @@ Se espera que en esta nueva iteración tengamos un avance en lo que respecta a l
 
 1. Se hizo uso del `code inspecor` para inspeccionar la aplicación y se pudo observar que hacian falta las mejoras referentes a los tags de las imágenes los cuales son atributos `contentDescrption`.
 
+![Screenshot from 2022-11-29 21-46-52](https://user-images.githubusercontent.com/98790008/205537967-ac5bea09-7501-4ca1-be65-4bbfec480fdc.png)
+
+Finalmente tras haber corregido los errores sugeridos de accesibilidad vemos que el reporte no presenta errores.
+![Screenshot from 2022-12-04 21-37-51](https://user-images.githubusercontent.com/98790008/205538055-151a2d38-c41f-4572-9ca9-f3784593c001.png)
+
+
 
 ## Reuniones
 - [Domingo 27NOV22](https://uniandes-my.sharepoint.com/:v:/g/personal/g_romeron2_uniandes_edu_co/EQV4hcBT0ydGoXVzBGbKUUkBC8KuyBPwb8uDdfjSGsw1Pw?e=FHZkoX)
