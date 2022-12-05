@@ -67,7 +67,7 @@
 * [Estrategia de pruebas Sprint 3](Estrategia-de-pruebas-sprint-3)
 
 ## APK del proyecto
-- [Vynils-APK]()
+- [Vynils-APK](https://github.com/gromeron/MISW-4203-Aplicaciones-moviles/releases/download/v3.0/app-vynils-v3.0.apk)
 
 ## Grafica de velocidad del sprint 2
 
@@ -87,6 +87,7 @@ Se espera que en esta nueva iteración tengamos un avance en lo que respecta a l
 - Inclusión de observables en el ViewModel para mejorar el comportamiento de la vista ante cambios que vienen de la API
 - La aplicación cumple con el concepto de vistas recicladas, ya que hace uso del módulo `RecyclerView` el cual permite reciclar las vistas en los componentes de listar elementos, y los consume nuevamente.
 - Se hizo la implementación del concepto de Data Binding, el cual permite optimizar memoria en la aplicación ya que los llamados a las variables no se hacen de manera repetitiva y solamente se renuevan las peticiones de los datos que hayan cambiado.
+- Se incluyo el uso de variables en el documento `strings.xml` asi como las de `colors.xml`
 
 ## Reporte de perfilamiento de la App
 
